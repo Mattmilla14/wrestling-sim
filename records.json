@@ -1,0 +1,54 @@
+{
+  "Jimmy John": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Crimson Titan": {
+    "wins": 0,
+    "losses": 1
+  },
+  "JJ": {
+    "wins": 0,
+    "losses": 1
+  },
+  "Iron Crusher": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Thunder Titan": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Crimson Wolf": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Crimson Falcon": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Brett Hart": {
+    "wins": 0,
+    "losses": 1
+  },
+  "Shadow Falcon": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Mighty Titan": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Tyler": {
+    "wins": 0,
+    "losses": 1
+  },
+  "Lightning Raptor": {
+    "wins": 1,
+    "losses": 0
+  },
+  "Tyler Nelson": {
+    "wins": 0,
+    "losses": 1
+  }
+}
